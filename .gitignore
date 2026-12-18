@@ -1,0 +1,6 @@
+# 只发布 playable 的东西，制作过程不进仓库
+deploy.sh
+*.py
+*.md.bak
+_shots/
+shots/

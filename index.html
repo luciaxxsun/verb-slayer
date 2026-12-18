@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>动词打怪 · 不规则动词大作战</title>
+<link rel="icon" href="shot_play.png">
+<style>
+  :root{ --teal:#2ee6c5; --gold:#ffd166; --ink:#070b1a; --panel:#101a33; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ background:var(--ink); color:#dfe9ff; font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;
+        line-height:1.7; -webkit-font-smoothing:antialiased; }
+  .sky{ position:fixed; inset:0; z-index:-1;
+        background:radial-gradient(90% 60% at 50% 0%, #16264d 0%, #0a1128 45%, #050814 100%); }
+  .sky::after{ content:""; position:absolute; inset:0; opacity:.55;
+        background-image:radial-gradient(1.5px 1.5px at 12% 22%, #fff 50%, transparent 51%),
+                         radial-gradient(1.5px 1.5px at 78% 12%, #cfe 50%, transparent 51%),
+                         radial-gradient(1.5px 1.5px at 34% 68%, #fff 50%, transparent 51%),
+                         radial-gradient(1.5px 1.5px at 63% 42%, #bff 50%, transparent 51%),
+                         radial-gradient(1.5px 1.5px at 88% 74%, #fff 50%, transparent 51%); }
+  .wrap{ max-width:960px; margin:0 auto; padding:64px 22px 90px; }
+  .kicker{ letter-spacing:.45em; font-size:12px; color:var(--teal); font-weight:700; }
+  h1{ font-size:clamp(40px,8vw,78px); line-height:1.05; margin:.18em 0 .1em; color:var(--gold);
+      text-shadow:0 0 28px rgba(255,209,102,.35), 0 6px 0 #6b4a10; }
+  h1 small{ display:block; font-size:clamp(12px,2vw,17px); letter-spacing:.5em;
+            color:#9fe8db; text-shadow:none; margin-top:.8em; font-weight:600; }
+  .lead{ font-size:clamp(15px,2.2vw,19px); color:#cfdcf7; margin:1.1em 0 1.6em; max-width:60ch; }
+  .cta{ display:inline-flex; align-items:center; gap:.6em; text-decoration:none;
+        font-weight:800; font-size:clamp(16px,2.4vw,21px); color:#04121a;
+        background:linear-gradient(180deg,#7ff5e2,#1fc9ad); padding:.75em 1.5em;
+        border:2px solid #bafff2; box-shadow:0 6px 0 #0b6c66, 0 0 34px rgba(46,230,197,.45); }
+  .cta:active{ transform:translateY(3px); box-shadow:0 3px 0 #0b6c66; }
+  .shot{ margin:44px 0 0; border:3px solid var(--teal); box-shadow:0 0 40px rgba(46,230,197,.25);
+         display:block; width:100%; }
+  .shot.small{ margin-top:16px; border-color:#2c4470; box-shadow:0 0 24px rgba(0,0,0,.45); }
+  h2{ font-size:clamp(20px,3vw,26px); margin:52px 0 14px; color:#fff; }
+  h2::before{ content:"▍"; color:var(--teal); margin-right:.25em; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; }
+  .card{ background:rgba(16,26,51,.78); border:2px solid #24325a; padding:16px 18px; }
+  .card b{ color:var(--gold); }
+  .keys{ display:grid; grid-template-columns:auto 1fr; gap:8px 16px; font-size:15px; align-items:center; }
+  .kbd{ display:inline-block; min-width:2.4em; text-align:center; padding:.12em .5em;
+        border:2px solid #3a4b78; border-bottom-width:3px; background:#0e1730;
+        color:#cfe0ff; font-weight:700; font-size:13px; }
+  ol{ padding-left:1.3em; } ol li{ margin:.28em 0; color:#c3d2ef; }
+  ol li b{ color:#fff; }
+  footer{ margin-top:60px; font-size:13px; color:#7f92b6; }
+  footer a{ color:#9df7ee; }
+</style>
+</head>
+<body>
+<div class="sky"></div>
+<div class="wrap">
+  <div class="kicker">英语 · 不规则动词 · 答题闯关</div>
+  <h1>动词打怪<small>VERB SLAYER</small></h1>
+  <p class="lead">83 个常用不规则动词，6 个关卡，每关一个词族。看中文、看原形，选出正确的过去式（挑战档还要选过去分词）——答对砍一刀，答错掉一颗心。</p>
+  <a class="cta" href="game.html">▶ 开始第 1 关</a>
+
+  <img class="shot" src="shot_play.png" alt="动词打怪 战斗画面截图">
+  <img class="shot small" src="shot_start.png" alt="动词打怪 开始页截图">
+
+  <h2>怎么玩</h2>
+  <div class="grid">
+    <div class="card keys">
+      <span><span class="kbd">1</span> <span class="kbd">2</span> <span class="kbd">3</span> <span class="kbd">4</span></span><span>选答案（也可以直接点）</span>
+      <span><span class="kbd">Enter</span></span><span>继续 / 开始下一关</span>
+      <span><span class="kbd">🔊</span></span><span>右上角，开关音效</span>
+      <span><span class="kbd">✕</span></span><span>右上角，回到首页换难度</span>
+    </div>
+    <div class="card">
+      <b>三档难度</b><br>
+      🐣 <b>妹妹档</b> —— 只考过去式，4 选项、8 秒、5 颗心、每关 6 题<br>
+      ⚔️ <b>普通</b> —— 只考过去式，4 选项、8 秒、4 颗心、每关 10 题<br>
+      🔥 <b>挑战</b> —— 过去式 + 过去分词混考，4 选项、6 秒、3 颗心、每关 10 题
+    </div>
+  </div>
+
+  <h2>六关</h2>
+  <div class="grid">
+    <div class="card"><ol>
+      <li><b>三态一模一样</b> — cut · cut · cut</li>
+      <li><b>-ought / -aught 家族</b> — think → thought</li>
+      <li><b>i → a → u 元音三变</b> — sing → sang → sung</li>
+    </ol></div>
+    <div class="card"><ol start="4">
+      <li><b>过去式变 o</b> — break → broke → broken</li>
+      <li><b>元老级动词</b> — go → went → gone</li>
+      <li><b>BOSS · 全混合</b> — 所有词族打乱重考</li>
+    </ol></div>
+  </div>
+
+  <h2>说明</h2>
+  <div class="card">
+    单文件 HTML5 游戏，不需要联网、不用装任何东西，打开网页就能玩。<br>
+    答对砍怪、连击加分翻倍；每关按正确率给 1～3 颗星，通关有总正确率和<b>错词本</b>。<br>
+    最高分和通关进度存在你自己的浏览器里，刷新不会丢。
+  </div>
+
+  <footer>© 2026 Ryan · 随便玩，源码在 <a href="https://github.com/luciaxxsun/verb-slayer">GitHub 仓库</a></footer>
+</div>
+</body>
+</html>
